@@ -1,0 +1,22 @@
+# Table of contents
+# Learn more at https://jupyterbook.org/customize/toc.html
+
+format: jb-book
+root: index
+
+parts:
+  - caption: Windows Server
+    numbered: true
+    chapters:
+      - file: docs/Windows-Server/01-introduction
+      - file: docs/Windows-Server/02-installation-and-configuration
+      - file: docs/Windows-Server/03-active-directory-and-domain-services
+      - file: docs/Windows-Server/04-iis-and-web-hosting
+      - file: docs/Windows-Server/05-powershell-and-security-basics
+  - caption: Computer Science Notes
+    numbered: true
+    chapters:
+      - file: docs/CS-Notes/01-computer-fundamentals
+      - file: docs/CS-Notes/02-networking-basics
+      - file: docs/CS-Notes/03-operating-systems
+
