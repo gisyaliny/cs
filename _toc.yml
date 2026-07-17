@@ -8,11 +8,7 @@ parts:
   - caption: Windows Server
     numbered: true
     chapters:
-      - file: docs/Windows-Server/01-introduction
-      - file: docs/Windows-Server/02-installation-and-configuration
-      - file: docs/Windows-Server/03-active-directory-and-domain-services
-      - file: docs/Windows-Server/04-iis-and-web-hosting
-      - file: docs/Windows-Server/05-powershell-and-security-basics
+      - file: docs/Windows-Server/01-windows-server-fundamentals
   - caption: Computer Science Notes
     numbered: true
     chapters:

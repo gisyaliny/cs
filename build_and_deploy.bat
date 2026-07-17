@@ -2,6 +2,9 @@
 setlocal EnableExtensions
 pushd "%~dp0"
 
+REM Remove previous build output before rebuilding
+if exist "_build" rmdir /s /q "_build"
+
 REM (Optional) auto-activate a local venv if it exists
 if exist ".venv\Scripts\activate.bat" call ".venv\Scripts\activate.bat"
 
